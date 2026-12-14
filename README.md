@@ -4,13 +4,9 @@
 
 📍 Lebrija, Sevilla, España
 
-Técnica Superior en Desarrollo de Aplicaciones Web (DAW)
-con más de cinco años de experiencia en gestión comercial,
-administración, pedidos y logística.
+Técnica Superior en Desarrollo de Aplicaciones Web (DAW) con más de cinco años de experiencia en gestión comercial, administración, pedidos y logística.
 
-Me interesa especialmente el comercio electrónico, el diseño
-web y la aplicación de la tecnología para mejorar los procesos
-empresariales.
+Me interesa especialmente el comercio electrónico, el diseño web y la aplicación de la tecnología para mejorar los procesos empresariales.
 
 ---
 
@@ -21,6 +17,7 @@ empresariales.
 - Posicionamiento SEO y marketing digital.
 - Gestión de inventarios, envíos y logística.
 - Creación de contenidos e identidad visual.
+- Inteligencia artificial aplicada al comercio electrónico.
 
 ## 💻 Tecnologías y herramientas
 
@@ -53,44 +50,47 @@ empresariales.
 
 ### 🐶 LANA | PrestaShop
 
-Proyecto formativo de comercio electrónico especializado
-en accesorios para perros.
+Proyecto formativo de comercio electrónico especializado en accesorios para perros.
 
-Creación de marca, configuración de productos, combinaciones,
-stock, transportistas, promociones y contenidos SEO.
+Creación de marca e identidad visual, configuración de catálogo, fichas de producto, combinaciones, stock, transportistas, promociones y contenidos SEO.
 
-### 🫒 Tierra Nueva | WordPress y WooCommerce
+[🌐 Ver portfolio interactivo de LANA](https://miriamcalvillo93-commits.github.io/lana-prestashop/)
 
-Proyecto personal en desarrollo dedicado al aceite de oliva
-virgen extra ecológico y productos gourmet.
-
-Diseño web, identidad visual y configuración de tienda online.
+[💻 Ver repositorio](https://github.com/miriamcalvillo93-commits/lana-prestashop)
 
 ### 🍋 Caviar Cítrico | Desarrollo Frontend
 
-Desarrollo de una página web responsive con HTML5, CSS3
-y JavaScript, con recetas interactivas y formulario de contacto.
+Proyecto personal de diseño y desarrollo de una página web para la presentación de un producto gourmet.
 
-[🔗 Ver repositorio](https://github.com/miriamcalvillo93-commits/caviar-citrico)
+Desarrollo con HTML5, CSS3 y JavaScript, diseño responsive, recetas interactivas y formulario de contacto en modo demostración.
+
+[🌐 Visitar página web](https://miriamcalvillo93-commits.github.io/caviar-citrico-web/)
+
+[💻 Ver código en GitHub](https://github.com/miriamcalvillo93-commits/caviar-citrico-web)
+
+### 🫒 Tierra Nueva | WordPress y WooCommerce
+
+Proyecto personal en desarrollo dedicado al aceite de oliva virgen extra ecológico y productos gourmet.
+
+Diseño web, creación de identidad visual, gestión de catálogo y configuración de una tienda online con WooCommerce.
+
+🚧 En desarrollo.
 
 ---
 
 ## 📚 Formación
 
-- Técnico Superior en Desarrollo de Aplicaciones Web.
+- Técnica Superior en Desarrollo de Aplicaciones Web (DAW).
 - Estudios universitarios en Finanzas y Contabilidad.
-- E-commerce, Ciberseguridad, SEO e IA (300 h, en curso).
-- Aplicaciones Ofimáticas: Word, Excel y Outlook.
+- E-commerce, Ciberseguridad, SEO e Inteligencia Artificial (300 h, en curso).
+- Aplicaciones Ofimáticas: Word, Excel y Outlook (125 h).
 - Inglés B1 – Aptis.
 
 ---
 
 ## 🎯 Objetivo profesional
 
-Busco oportunidades en comercio electrónico, gestión de
-tiendas online, operaciones digitales y desarrollo web,
-donde pueda combinar mi experiencia empresarial con mis
-conocimientos tecnológicos.
+Busco oportunidades en comercio electrónico, gestión de tiendas online, operaciones digitales y desarrollo web, donde pueda combinar mi experiencia en gestión empresarial con mis conocimientos tecnológicos.
 
 ## 📫 Contacto
 
